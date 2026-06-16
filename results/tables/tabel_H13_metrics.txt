@@ -1,0 +1,22 @@
+TABEL H13 — METRIK UTAMA SIMULASI BPH (v8.1 — Model SIS Diskrit)
+==========================================================================================
+  Skenario                  M1 ρ(W)  M2 N_it     M3 r̄*  M4 A*(>0.1)       Std                         Status
+------------------------------------------------------------------------------------------
+  S1                         3.4434       31   0.842552       1.0000  0.022456 indikasi pada parameter skenario
+  S2                         6.4180       20   0.880808       1.0000  0.017498 indikasi pada parameter skenario
+  S3                         8.7237       13   0.896035       1.0000  0.008019 indikasi pada parameter skenario
+  Pusat-1                    6.4180       20   0.880808       1.0000  0.017498 indikasi pada parameter skenario
+  Sudut-1                    6.4180       23   0.880808       1.0000  0.017497 indikasi pada parameter skenario
+  Sudut-4-seimbang           6.4180       22   0.880808       1.0000  0.017497 indikasi pada parameter skenario
+  Sudut-4-tinggi             6.4180       20   0.880808       1.0000  0.017498 indikasi pada parameter skenario
+==========================================================================================
+  CATATAN:
+  M1 = spectral radius ρ(W)  [8], [9]
+  M2 = jumlah iterasi sampai ‖r(t+1)−r(t)‖∞ < 10⁻⁶  (definisi komputasional)
+  M3 = rata-rata risiko steady state r̄*
+  M4 = proporsi petak r* > 0.1  (ambang operasional visualisasi; bukan ambang ekonomi/biologis BPH)
+  M2–M4 adalah hasil simulasi eksploratif pada parameter β=0.3 dan δ=0.1.
+  G3 selesai secara numerik untuk parameter eksploratif ini; wajib diulang setelah G2 selesai.
+  Residual ekuilibrium numerik disimpan di h13_metrics.json sebagai residual_inf = ‖F(r*)−r*‖∞.
+  Status 'indikasi' ≠ klaim analitik/final. β dan δ belum dikalibrasi (Gap G2).
+  Validasi tren data [14] ditunda — menunggu model intervensi (Gap G6).

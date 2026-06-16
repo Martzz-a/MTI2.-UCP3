@@ -1,0 +1,182 @@
+{
+  "S1": {
+    "label": "Sumber Tengah \u2014 E\u2084 (von Neumann)",
+    "topology": "E4",
+    "lambda": 0.006,
+    "n_edges": 40,
+    "rho_W": 3.443379,
+    "status_lokal": "indikasi pada parameter skenario (\u03b2\u00b7\u03c1(W)/\u03b4 = 10.3301 > 1; r=0 tidak stabil lokal)",
+    "threshold_ratio": 10.330137704265537,
+    "residual_inf": 4.319344510950174e-07,
+    "n_iter": 31,
+    "converged": true,
+    "r_max_steady": 0.86553,
+    "r_mean_steady": 0.842552,
+    "beta_used": 0.3,
+    "delta_used": 0.1,
+    "sources_k_0based": {
+      "12": 0.045
+    },
+    "sources_k_1based": {
+      "13": 0.045
+    }
+  },
+  "S2": {
+    "label": "Sumber Sudut Homogen \u2014 E\u2088 (Moore), r\u2080=0.045 per sudut",
+    "topology": "E8",
+    "lambda": 0.006,
+    "n_edges": 72,
+    "rho_W": 6.418031,
+    "status_lokal": "indikasi pada parameter skenario (\u03b2\u00b7\u03c1(W)/\u03b4 = 19.2541 > 1; r=0 tidak stabil lokal)",
+    "threshold_ratio": 19.254093257427712,
+    "residual_inf": 2.6106958483929077e-07,
+    "n_iter": 20,
+    "converged": true,
+    "r_max_steady": 0.898195,
+    "r_mean_steady": 0.880808,
+    "beta_used": 0.3,
+    "delta_used": 0.1,
+    "sources_k_0based": {
+      "0": 0.045,
+      "4": 0.045,
+      "20": 0.045,
+      "24": 0.045
+    },
+    "sources_k_1based": {
+      "1": 0.045,
+      "5": 0.045,
+      "21": 0.045,
+      "25": 0.045
+    }
+  },
+  "S3": {
+    "label": "Multi-sumber \u2014 E\u2082 lokal d\u22642 (eksploratif), r\u2080=0.045 per titik",
+    "topology": "E2",
+    "lambda": 0.009,
+    "n_edges": 102,
+    "rho_W": 8.723662,
+    "status_lokal": "indikasi pada parameter skenario (\u03b2\u00b7\u03c1(W)/\u03b4 = 26.1710 > 1; r=0 tidak stabil lokal)",
+    "threshold_ratio": 26.17098475875404,
+    "residual_inf": 9.507086795590425e-08,
+    "n_iter": 13,
+    "converged": true,
+    "r_max_steady": 0.905606,
+    "r_mean_steady": 0.896035,
+    "beta_used": 0.3,
+    "delta_used": 0.1,
+    "sources_k_0based": {
+      "2": 0.045,
+      "6": 0.045,
+      "12": 0.045,
+      "16": 0.045,
+      "22": 0.045
+    },
+    "sources_k_1based": {
+      "3": 0.045,
+      "7": 0.045,
+      "13": 0.045,
+      "17": 0.045,
+      "23": 0.045
+    }
+  },
+  "Pusat-1": {
+    "label": "Pusat-1 \u2014 E\u2088, 1 sumber tengah (baseline posisi)",
+    "topology": "E8",
+    "lambda": 0.006,
+    "n_edges": 72,
+    "rho_W": 6.418031,
+    "status_lokal": "indikasi pada parameter skenario (\u03b2\u00b7\u03c1(W)/\u03b4 = 19.2541 > 1; r=0 tidak stabil lokal)",
+    "threshold_ratio": 19.254093257427712,
+    "residual_inf": 3.1494320074099136e-07,
+    "n_iter": 20,
+    "converged": true,
+    "r_max_steady": 0.898195,
+    "r_mean_steady": 0.880808,
+    "beta_used": 0.3,
+    "delta_used": 0.1,
+    "sources_k_0based": {
+      "12": 0.045
+    },
+    "sources_k_1based": {
+      "13": 0.045
+    }
+  },
+  "Sudut-1": {
+    "label": "Sudut-1 \u2014 E\u2088, 1 sumber sudut kiri atas",
+    "topology": "E8",
+    "lambda": 0.006,
+    "n_edges": 72,
+    "rho_W": 6.418031,
+    "status_lokal": "indikasi pada parameter skenario (\u03b2\u00b7\u03c1(W)/\u03b4 = 19.2541 > 1; r=0 tidak stabil lokal)",
+    "threshold_ratio": 19.254093257427712,
+    "residual_inf": 1.461580456663114e-07,
+    "n_iter": 23,
+    "converged": true,
+    "r_max_steady": 0.898195,
+    "r_mean_steady": 0.880808,
+    "beta_used": 0.3,
+    "delta_used": 0.1,
+    "sources_k_0based": {
+      "0": 0.045
+    },
+    "sources_k_1based": {
+      "1": 0.045
+    }
+  },
+  "Sudut-4-seimbang": {
+    "label": "Sudut-4-seimbang \u2014 E\u2088, 4 sudut \u03a3r(0)=0.045",
+    "topology": "E8",
+    "lambda": 0.006,
+    "n_edges": 72,
+    "rho_W": 6.418031,
+    "status_lokal": "indikasi pada parameter skenario (\u03b2\u00b7\u03c1(W)/\u03b4 = 19.2541 > 1; r=0 tidak stabil lokal)",
+    "threshold_ratio": 19.254093257427712,
+    "residual_inf": 1.4177730278674971e-07,
+    "n_iter": 22,
+    "converged": true,
+    "r_max_steady": 0.898195,
+    "r_mean_steady": 0.880808,
+    "beta_used": 0.3,
+    "delta_used": 0.1,
+    "sources_k_0based": {
+      "0": 0.01125,
+      "4": 0.01125,
+      "20": 0.01125,
+      "24": 0.01125
+    },
+    "sources_k_1based": {
+      "1": 0.01125,
+      "5": 0.01125,
+      "21": 0.01125,
+      "25": 0.01125
+    }
+  },
+  "Sudut-4-tinggi": {
+    "label": "Sudut-4-tinggi (=S2) \u2014 E\u2088, 4 sudut r\u2080=0.045",
+    "topology": "E8",
+    "lambda": 0.006,
+    "n_edges": 72,
+    "rho_W": 6.418031,
+    "status_lokal": "indikasi pada parameter skenario (\u03b2\u00b7\u03c1(W)/\u03b4 = 19.2541 > 1; r=0 tidak stabil lokal)",
+    "threshold_ratio": 19.254093257427712,
+    "residual_inf": 2.6106958483929077e-07,
+    "n_iter": 20,
+    "converged": true,
+    "r_max_steady": 0.898195,
+    "r_mean_steady": 0.880808,
+    "beta_used": 0.3,
+    "delta_used": 0.1,
+    "sources_k_0based": {
+      "0": 0.045,
+      "4": 0.045,
+      "20": 0.045,
+      "24": 0.045
+    },
+    "sources_k_1based": {
+      "1": 0.045,
+      "5": 0.045,
+      "21": 0.045,
+      "25": 0.045
+    }
+  }
+}

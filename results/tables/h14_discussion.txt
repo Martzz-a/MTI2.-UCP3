@@ -1,0 +1,63 @@
+H14 — POIN DISKUSI (DRAFT DISCUSSION SECTION) — v8.1
+========================================================================
+
+⚠  PERINGATAN: β dan δ belum dikalibrasi (Gap G2).
+   Semua klaim status di bawah adalah 'indikasi numerik', BUKAN
+   klaim analitik. Jangan gunakan 'endemik terbukti'.
+
+§ D1. Spectral Radius dan Kestabilan Lokal
+----------------------------------------
+Dari Teorema 3.1 [9], Jacobian di sekitar r=0 adalah J(0)=(1−δ)I+βW.
+Keadaan bebas serangan stabil lokal apabila ρ(J(0))<1. Pada parameter yang diuji,
+β·ρ(W) > δ menunjukkan adanya arah perturbasi dengan faktor pertumbuhan >1.
+Nilai ρ(W) per skenario:
+  • S1: ρ(W) = 3.4434, β·ρ(W)/δ = 10.3301
+  • S2: ρ(W) = 6.4180, β·ρ(W)/δ = 19.2541
+  • S3: ρ(W) = 8.7237, β·ρ(W)/δ = 26.1710
+Keberadaan kandidat titik tetap positif r* > 0 diperiksa melalui
+simulasi numerik dan residual titik tetap. Residual kecil belum
+membuktikan kestabilan analitik r*. Analisis kestabilan r* memerlukan
+evaluasi Jacobian di sekitar r* atau uji perturbasi numerik khusus.
+
+§ D2. Perbandingan Eksploratif Antar-Skenario Utama
+----------------------------------------
+Kecepatan konvergensi: S1=31 iter, S2=20 iter, S3=13 iter.
+S3 (E₂ lokal, |E|=102) menggunakan λ=0.009 (sensitivitas).
+Perbedaan M2 dan M3 tidak dapat diatribusikan hanya pada topologi
+karena skenario juga berbeda dalam nilai λ, jumlah sumber, posisi
+sumber, dan total risiko awal. Untuk efek topologi murni, gunakan
+perbandingan dengan kondisi awal dan λ yang sama.
+Perbandingan kecepatan antar skenario tetap eksploratif karena β/δ
+yang digunakan belum terverifikasi sebagai hasil kalibrasi (Gap G2).
+
+§ D3. M4 — Proporsi Petak Berisiko (threshold 0.1)
+----------------------------------------
+M4 = proporsi petak r* > 0.1 (ambang operasional visualisasi; bukan ambang ekonomi/biologis BPH).
+  • S1: 100.0%  • S2: 100.0%  • S3: 100.0%
+Ambang 0.1 berbeda dari versi lama (0.5) dan hanya digunakan
+sebagai ambang operasional visualisasi risiko penelitian ini.
+
+§ D4. Sub-skenario Posisi Sumber
+----------------------------------------
+Perbandingan Pusat-1 vs Sudut-1 (massa sama, topologi E₈) menghasilkan
+efek posisi sumber yang terisolasi. Perbandingan Pusat-1 vs
+Sudut-4-seimbang menguji perubahan dari satu sumber terpusat menjadi
+empat sumber tersebar dengan total risiko awal yang sama; perbandingan
+ini bukan isolasi murni efek jumlah sumber. Lihat tabel_sub_skenario.txt untuk detail.
+
+§ D5. Validasi Tren Data [14] — Ditunda
+----------------------------------------
+Validasi tren data [14] DITUNDA.
+Data [14] melaporkan tren populasi menurun → konsisten dengan skenario
+intervensi, bukan tanpa intervensi. Validasi dilakukan setelah
+skenario intervensi diimplementasikan (Gap G6).
+
+§ D6. Keterbatasan dan Gap
+----------------------------------------
+  • Gap G2: β dan δ belum dikalibrasi — prioritas utama sebelum final.
+  • Gap G3: Selesai secara numerik untuk parameter eksploratif; ulangi setelah G2 selesai.
+  • Gap G6: Validasi tren data [14] menunggu model intervensi.
+  • Grid 5×5 = 25 petak: skala lahan = 1 ha sebagai asumsi geometris eksploratif; perlu validasi lebih luas.
+  • Model deterministik: tidak memasukkan stokastisitas cuaca/musim.
+
+========================================================================

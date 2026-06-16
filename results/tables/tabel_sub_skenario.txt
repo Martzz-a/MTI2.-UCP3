@@ -1,0 +1,14 @@
+TABEL SUB-SKENARIO — POSISI DAN PERSEBARAN SUMBER (v8.1)
+==========================================================================================
+  Sub-skenario              M1 ρ(W)  M2 N_it     M3 r̄*  M4 A*(>0.1)                    Status
+------------------------------------------------------------------------------------------
+  Pusat-1                    6.4180       20   0.880808       1.0000 indikasi pada parameter skenario
+  Sudut-1                    6.4180       23   0.880808       1.0000 indikasi pada parameter skenario
+  Sudut-4-seimbang           6.4180       22   0.880808       1.0000 indikasi pada parameter skenario
+  Sudut-4-tinggi             6.4180       20   0.880808       1.0000 indikasi pada parameter skenario
+==========================================================================================
+
+  Perbandingan yang valid:
+  Pusat-1 vs Sudut-1         → efek POSISI terisolasi (massa sama Σr=0.045)
+  Pusat-1 vs Sudut-4-seimbang → satu sumber terpusat vs empat sumber tersebar (massa sama; bukan isolasi murni jumlah sumber)
+  Sudut-4-tinggi (=S2)        → kasus tekanan tinggi (Σr=0.180)

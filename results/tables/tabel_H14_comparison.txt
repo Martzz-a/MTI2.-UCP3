@@ -1,0 +1,20 @@
+TABEL H14 — PERBANDINGAN SKENARIO UTAMA: IMPLIKASI PRAKTIS (v8.1)
+===========================================================================
+  Aspek                                      S1            S2            S3
+---------------------------------------------------------------------------
+  Topologi konektivitas            E₄ von Neumann      E₈ Moore   E₂ d≤2 unit
+  Nilai λ (unit petak⁻¹)                  0.006         0.006         0.009
+  Jumlah sisi |E|                            40            72           102
+  ρ(W)                                   3.4434        6.4180        8.7237
+  Iterasi (M2)                               31            20            13
+  r̄* mean steady (M3)                 0.842552      0.880808      0.896035
+  A* petak r*>0.1 (M4)                   100.0%        100.0%        100.0%
+  Status                           indikasi pada parameter skenario  indikasi pada parameter skenario  indikasi pada parameter skenario
+===========================================================================
+
+  PERINGATAN INTERPRETASI:
+  β dan δ belum dikalibrasi (Gap G2). M2–M4 adalah hasil simulasi
+  eksploratif pada parameter sementara, bukan hasil final penelitian.
+  Perbedaan M2/M3 antarskenario tidak dapat diatribusikan hanya pada topologi
+  karena λ, jumlah sumber, posisi sumber, dan total risiko awal juga berbeda.
+  Validasi tren data [14]: ditunda — lihat Gap G6.
